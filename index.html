@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/styles_nav_footer.css">
+    <link rel="stylesheet" href="css/styles_carrusel.css">
+    <link rel="stylesheet" href="css/styles_galeria.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img class="logomoto" src="img/moto.jpg" alt="">
+            <h1>MotoBike</h1>
+        </div>
+        <nav>
+            <ul class="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    
+    <!--Carrusel-->
+    <div class="contenItemCarrusel">
+        <div class="itemCarrusel" id="itemCarrusel-1">
+            <div class="tarjetaCarrusel" id="tarjetaCarrusel-1">
+                <div class="capop"></div>
+                <img src="img/z900.webp" alt="Kawasaki" class="imgCarrusel">
+                <div class="textSuperpuesto">
+                    <h2>Kawasaki</h2>
+                    <p>La Kawasaki Ninja 1000 SX ​ es una motocicleta de la serie Ninja del fabricante japonés Kawasaki vendida desde 2011. Aparte de su nombre, no tiene relación con la Ninja 1000R. producido entre 1986 y 1989, o para otras motocicletas Ninja.</p>
+                </div>
+            </div>
+            <div class="flechasCarrusel">
+                <a href="#itemCarrusel-3" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-left iconoCarrusel" aria-hidden="true"></i>
+                </a>
+                <a href="#itemCarrusel-2" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-right iconoCarrusel" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+        <div class="itemCarrusel" id="itemCarrusel-2">
+            <div class="tarjetaCarrusel" id="tarjetaCarrusel-2">
+                <div class="capop"></div>
+                <img src="img/Suzuki-Vstrom-800.jpg" alt="ruedas" class="imgCarrusel">
+                <div class="textSuperpuesto">
+                    <h2>Suzuki-Vstrom-800</h2>
+                    <p>La Suzuki V-Strom 800 es una motocicleta dual-sport producida por Suzuki, que fue presentada en el EICMA de 2022. Incluye la versión más todoterreno V-Strom 800 DE. Dentro de los modelos V-Strom anteriores, este modelo se sitúa entre el 650 y el 1050.</p>
+                </div>
+            </div>
+            <div class="flechasCarrusel">
+                <a href="#itemCarrusel-1" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-left iconoCarrusel" aria-hidden="true"></i>
+                </a>
+                <a href="#itemCarrusel-3" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-right iconoCarrusel" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+        <div class="itemCarrusel" id="itemCarrusel-3">
+            <div class="tarjetaCarrusel" id="tarjetaCarrusel-3">
+                <div class="capop"></div>
+                <img src="img/1366_2000.jpeg" class="imgCarrusel">
+                <div class="textSuperpuesto">
+                    <h2>Suzuki V-Strom 800</h2>
+                    <P>La novedad más importante que la marca de Hamamatsu presenta en Milán es la nueva V-Strom 800DE, que completa la gama trail de Suzuki con esta equilibrada versión con aspiraciones camperas pero sin intención de perder ni un ápice de sus cualidades asfálticas ni de su versatilidad para el día a día.</P>
+                </div>
+            </div>
+            <div class="flechasCarrusel">
+                <a href="#itemCarrusel-2" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-left iconoCarrusel" aria-hidden="true"></i>
+                </a>
+                <a href="#itemCarrusel-1" class="linkTarjetaCarrusel">
+                    <i class="fa fa-angle-right iconoCarrusel" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!--Contenido de la pagina-->
+    
+    <div class="h2">
+        <h2>Modelos</h2>
+    </div>
+    <section class="contenido">
+        <div class="mostrador" id="mostrador">
+            <di class="fila">
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img//NKD-EX75.jpg" alt="">
+                        <p class="descripcion">Modelo NKD-EX75 </p>
+                        <span class="precio">1.100$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/3XTZ150.jpg" alt="">
+                        <p class="descripcion">Modelo  XTZ150Fi </p>
+                        <span class="precio">2.300$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img//bajaj-ct-100.jpg" alt="">
+                        <p class="descripcion">Modelo Bajaj CT100 ES SPOKE </p>
+                        <span class="precio">2.000$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/hero-xtreme-125.jpg" alt="">
+                        <p class="descripcion">Modelo Hero Hunk 125r </p>
+                        <span class="precio">1.900$</span>
+                        
+                    </div>
+                </div>
+            </di>
+            <div class="fila">
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/Crypton-FI-verde.jpg" alt="">
+                        <p class="descripcion">Modelo AKT Crypton FI  </p>
+                        <span class="precio">1.600$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/tvs-raider-125-drum-jpg.jpg" alt="">
+                        <p class="descripcion">Modelo tvs raider 125 </p>
+                        <span class="precio">2.500$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/horse-rl.jpg" alt="">
+                        <p class="descripcion">Modelo horse || RL </p>
+                        <span class="precio">900$</span>
+                        
+                    </div>
+                </div>
+                <div class="item" onclick="cargar(this)">
+                    <div class="contenedorFoto">
+                        <img src="img/ESCUDA3.jpg" alt="">
+                        <p class="descripcion">Modelo escuda </p>
+                        <span class="precio">2.000$</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Contenido del producto seleccionado-->
+        <div class="seleccion" id="seleccion">
+            <div class="cerrar" onclick="cerrar()">
+                &#x2715
+            </div>
+            <div class="info">
+                <img src="img/NKD-EX75.jpg" alt="" id="img">
+                <h2 id="modelo">Modelo NKD-EX75</h2>
+                <p id="descripcion">Descripcion modelo NKD-EX75</p>
+
+                <span class="precio" id="precio">1.100$</span>
+
+                <div class="fila">
+                    <div class="size">
+                        <label for="">color</label>
+                        <select name="" id="">
+                            <option value="">Azul</option>
+                            <option value="">Verde</option>
+                            <option value="">Amarillo</option>
+                            <option value="">Rojo</option>
+                        </select>
+                    </div>
+                    <button>Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="contenFooter">
+        <div class="contenElementos">
+            <div class="contenRedes">
+                <a href="https://www.youtube.com/?app=desktop&hl=es" target="_blank"><img class="imgRedes" src="img/youtube.png" alt="" width="50px"></a>
+                <a href="https://www.facebook.com/?locale=es_LA" target="_blank"><img class="imgRedes" src="img/facebook.png" alt="" width="50px"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img class="imgRedes" src="img/instagram.png" alt="" width="50px"></a>
+            </div>
+        </div>
+        <footer>
+            
+                <div class="footer-links">
+                <ul>
+                    <li><a href="#">Acerca de nosotros</a></li>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                </ul>
+                </div>
+                <p>© 2025 Hecho por Angel Muñoz Peña</p>
+            
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

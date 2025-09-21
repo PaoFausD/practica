@@ -1,0 +1,79 @@
+
+.header{
+    background-color: rgb(2, 7, 8);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    height: 70px;
+    
+}
+.header .navLinks{
+    list-style-type: none;
+    padding-right:20px ;
+}
+.header .navLinks li{
+    display:inline-block;
+    padding: 30px;
+    
+}
+
+.header .navLinks li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 6px;
+    
+}
+.header p{
+    color: white;
+    font-size: 20px;
+    padding-left: 20px;
+}
+.header .navLinks li a:hover{
+    background-image: linear-gradient(#162421,#4c9751);
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 15px;
+    padding: 20px;
+}
+.logo p{
+    padding-top: 10px;
+}
+.logomoto{
+    width: 70px;
+}
+/*Footer*/
+.contenFooter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 200px;
+}
+.contenRedes{
+    display: flex;
+    gap: 20px;
+}
+.footer-links ul li{
+    list-style-type: none;
+    display:inline-block;
+    padding: 20px;;
+}
+.footer-links ul li a{
+    text-align: none;
+    color: white;
+    text-decoration: none;
+}
+.contenFooter footer p{
+    text-align: center;
+    color: white;
+}
+
+
+
+
